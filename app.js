@@ -10,7 +10,7 @@ document.getElementById("transactionForm").addEventListener("submit", async func
     const status = document.getElementById("status");
 
     // your webhook endpoint
-    const webhookURL = "https://nihaaltech.app.n8n.cloud/webhook-test/user-verified";
+    const webhookURL = "https://nihaaltech.app.n8n.cloud/webhook/user-verified";
 
     const data = {
         name: name,
